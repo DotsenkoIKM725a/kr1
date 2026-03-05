@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int grade;
+    cout << "Enter your grade:  ";
+    cin >> grade;
+    switch (grade)
+    {
+    case 5:
+        cout << "A";
+        break;
+
+    case 4:
+        cout << "B";
+        break;
+
+    case 3:
+        cout << "C";
+        break;
+
+    case 2:
+        cout << "FX";
+        break;
+
+    case 1:
+        cout << "F";
+        break;
+
+    default:
+        cout << "Invalid number =)";
+    }
+
+    return 0;
+}
